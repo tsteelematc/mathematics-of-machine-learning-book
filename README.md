@@ -80,18 +80,19 @@ PhD mathematician turned ML engineer Tivadar Danka—known for his intuitive tea
 <details open> 
   <summary><h2>Requirements for this book</summary>
 
-  You can run these Jupyter notebooks on remotely on cloud platforms like Google Colab, or locally on your machine. If you decide to run them virtually, you should create a virtual environment first:
+  You can run these Jupyter notebooks on cloud platforms like Google Colab, or locally with [uv](https://docs.astral.sh/uv/). From the repository root, run:
 
 ```
-virtualenv .venv
+uv sync
 ```
 
-After the enviromnment is created, activate it and install the required Python packages.
+This creates a local `.venv` and installs the dependencies from the lockfile. Start JupyterLab with:
 
 ```
-source .venv/bin/activate
-pip install -r requirements.txt
+uv run jupyter lab
 ```
+
+If you prefer pip or use a platform that expects a requirements file, install the dependencies with `pip install -r requirements.txt`.
 
   </details>
     
